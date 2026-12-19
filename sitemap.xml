@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://skydivealternative.online/</loc><lastmod>2026-12-16</lastmod></url>
-<url><loc>https://skydivealternative.online/freefall</loc><lastmod>2026-12-16</lastmod></url>
-<url><loc>https://skydivealternative.online/opensky</loc><lastmod>2026-12-16</lastmod></url>
-<url><loc>https://skydivealternative.online/localdive</loc><lastmod>2026-12-16</lastmod></url>
-<url><loc>https://skydivealternative.online/windows</loc><lastmod>2026-12-16</lastmod></url>
-<url><loc>https://skydivealternative.online/linux</loc><lastmod>2026-12-16</lastmod></url>
-<url><loc>https://skydivealternative.online/what-is-skydive</loc><lastmod>2026-12-16</lastmod></url>
-<url><loc>https://skydivealternative.online/install-guide</loc><lastmod>2026-12-16</lastmod></url>
-<url><loc>https://skydivealternative.online/open-skydive</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://skydivealternative.online/freefall-skydive</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
+<url><loc>https://skydivealternative.online/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://skydivealternative.online/freefall</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://skydivealternative.online/opensky</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://skydivealternative.online/localdive</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://skydivealternative.online/windows</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://skydivealternative.online/linux</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://skydivealternative.online/what-is-skydive</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://skydivealternative.online/install-guide</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://skydivealternative.online/open-skydive</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://skydivealternative.online/freefall-skydive</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://skydivealternative.online/deskdive</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://skydivealternative.online/zh</loc><lastmod>2026-12-19</lastmod></url>
 </urlset>
